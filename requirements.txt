@@ -1,0 +1,16 @@
+python-dotenv
+pypdf
+python-docx
+nltk
+sentence-transformers
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-chroma
+langchain-cohere
+faiss-cpu
+rank-bm25
+fastapi
+uvicorn
+python-multipart
